@@ -9,6 +9,11 @@
 // `factorial(2)` to return `2`, and so on.
 //
 // Use only what you learned! No loops yet, so you'll have to use recursion!
+fn factorial(n: u32) -> u32 {
+    // this means (1..n+1) and multiply the whole array together
+    // when 'n' is 3, it would be 1..3 => 1 x 2 x 3
+    (1..=n).product()
+}
 
 #[cfg(test)]
 mod tests {
