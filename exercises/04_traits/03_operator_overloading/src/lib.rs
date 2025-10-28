@@ -7,8 +7,18 @@ struct Ticket {
 }
 
 // TODO: Implement the `PartialEq` trait for `Ticket`.
+// pub trait PartialEq {
+//     fn eq(&self, other: &Self) -> bool;
+//     fn ne(&self, other: &Self) -> bool;
+// }
 
-impl PartialEq for Ticket {}
+impl PartialEq for Ticket {
+    fn eq(&self, other: &Ticket) -> bool {
+        self.title == other.title &&
+            self.description == other.description &&
+            self.status == other.status
+    }
+}
 
 #[cfg(test)]
 mod tests {
